@@ -44,6 +44,10 @@ window.CATALOG = {
   ],
   "posts": [
     {
+      "name": "AI工具工作流全套备忘录",
+      "href": "/posts_from_2027/A_AIbeiwanglu260916"
+    },
+    {
       "name": "前往“2024年1月1日”之前的博文处",
       "href": "/index_OLD.html"
     }
