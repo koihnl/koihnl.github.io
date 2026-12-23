@@ -44,6 +44,17 @@ HIDDEN_PARTS = [
     "posts/A_E-RTu_261107/",  # 嵌入的图形编辑器工具，不作为博文收录
 ]
 
+# 手动固定条目：不参与自动扫描、始终保留在目录里（特殊导航 / 工具页）。
+# 新增固定入口时在这里追加 { name, href } 即可。
+MANUAL_TOOLS = [
+    { "name": "下载の库", "href": "/files" },
+    { "name": "E-R图绘制", "href": "/posts/A_E-RTu_261107" },
+]
+
+MANUAL_POSTS = [
+    { "name": "前往“2024年1月1日”之前的博文处", "href": "/index_OLD.html" },
+]
+
 # 博文允许的最大目录层级（相对 posts/）：
 #   1 层 = posts/slug.html；2 层 = posts/slug/index.html 或 posts/sub/slug.html
 # 嵌套更深的（如第三方插件插件目录）一律不收录。
@@ -68,16 +79,7 @@ TIME_DESC_DIRS = ["posts_from_2027"]
 # 输出文件（相对仓库根）
 OUTPUT_FILE = "js/catalog-data.js"
 
-# 手动固定条目：不参与自动扫描、始终保留在目录里（特殊导航 / 工具页）。
-# 新增固定入口时在这里追加 { name, href } 即可。
-MANUAL_TOOLS = [
-    { "name": "下载の库", "href": "/files" },
-    { "name": "E-R图绘制", "href": "/posts/A_E-RTu_261107" },
-]
 
-MANUAL_POSTS = [
-    { "name": "前往“2024年1月1日”之前的博文处", "href": "/index_OLD.html" },
-]
 
 # ----------------------------------------------------------------------------
 # 逻辑区
@@ -245,7 +247,7 @@ def main() -> None:
 
     payload = json.dumps(catalog, ensure_ascii=False, indent=2)
     output = (
-        "/* 自动生成，请勿手工编辑。由 tools/scan-catalog.py 扫描仓库生成。 */\n"
+        "/* 自動生成 請勿手工編輯。由錦鯉未離製作代碼，通過 tools/scan-catalog.py 掃描倉庫生成。 */\n"
         "window.CATALOG = " + payload + ";\n"
     )
 
