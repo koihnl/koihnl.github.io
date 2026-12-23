@@ -44,8 +44,48 @@ window.CATALOG = {
   ],
   "posts": [
     {
+      "name": "notFoundDLLRegisterServer",
+      "href": "/posts_from_2027/notFoundDLLRegisterServer"
+    },
+    {
+      "name": "OPPO 小布助手说明书 · 给爸妈的对话手册",
+      "href": "/posts_from_2027/A_opposhuomingshu260916"
+    },
+    {
+      "name": "安卓U盘默认文件夹说明",
+      "href": "/posts_from_2027/A_FileNameAndroid_is"
+    },
+    {
+      "name": "FormatDiskBeforeUse",
+      "href": "/posts_from_2027/FormatDiskBeforeUse"
+    },
+    {
+      "name": "广东肠粉·陕淳版 完整食谱",
+      "href": "/posts_from_2027/A_XCF_GDCF260712"
+    },
+    {
+      "name": "U盘位置不可用 无法访问 此卷不包含可识别的文件系统 请确定所有请求的文件系统驱动程序已加载，且此卷未损坏",
+      "href": "/posts_from_2027/A_UPBKY"
+    },
+    {
+      "name": "OPPO ADB卸载预装软件完整教程",
+      "href": "/posts_from_2027/A_OPPO_ADB_"
+    },
+    {
+      "name": "由Aegisub生成的Ass字幕格式",
+      "href": "/posts_from_2027/subtitleFormatGeneratedByAegisubInASS"
+    },
+    {
       "name": "AI工具工作流全套备忘录",
       "href": "/posts_from_2027/A_AIbeiwanglu260916"
+    },
+    {
+      "name": "学习心得：一键互切「仅电脑屏幕 / 仅第二屏幕」BAT脚本",
+      "href": "/posts_from_2027/EXT2PCandPC2EXT"
+    },
+    {
+      "name": "⌊电脑篇⌉ 电脑声音无法出现",
+      "href": "/posts_from_2027/EDc-sound"
     },
     {
       "name": "前往“2024年1月1日”之前的博文处",
