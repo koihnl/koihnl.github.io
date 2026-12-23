@@ -1,4 +1,4 @@
-/* 自动生成，请勿手工编辑。由 tools/scan-catalog.py 扫描仓库生成。 */
+/* 自動生成 請勿手工編輯。由錦鯉未離製作代碼，通過 tools/scan-catalog.py 掃描倉庫生成。 */
 window.CATALOG = {
   "tools": [
     {
@@ -44,6 +44,10 @@ window.CATALOG = {
   ],
   "posts": [
     {
+      "name": "U盘位置不可用 无法访问 此卷不包含可识别的文件系统 请确定所有请求的文件系统驱动程序已加载，且此卷未损坏",
+      "href": "/posts_from_2027/A_UPBKY"
+    },
+    {
       "name": "notFoundDLLRegisterServer",
       "href": "/posts_from_2027/notFoundDLLRegisterServer"
     },
@@ -60,24 +64,20 @@ window.CATALOG = {
       "href": "/posts_from_2027/FormatDiskBeforeUse"
     },
     {
-      "name": "广东肠粉·陕淳版 完整食谱",
-      "href": "/posts_from_2027/A_XCF_GDCF260712"
-    },
-    {
-      "name": "U盘位置不可用 无法访问 此卷不包含可识别的文件系统 请确定所有请求的文件系统驱动程序已加载，且此卷未损坏",
-      "href": "/posts_from_2027/A_UPBKY"
-    },
-    {
-      "name": "OPPO ADB卸载预装软件完整教程",
-      "href": "/posts_from_2027/A_OPPO_ADB_"
-    },
-    {
       "name": "由Aegisub生成的Ass字幕格式",
       "href": "/posts_from_2027/subtitleFormatGeneratedByAegisubInASS"
     },
     {
       "name": "AI工具工作流全套备忘录",
       "href": "/posts_from_2027/A_AIbeiwanglu260916"
+    },
+    {
+      "name": "OPPO ADB卸载预装软件完整教程",
+      "href": "/posts_from_2027/A_OPPO_ADB_"
+    },
+    {
+      "name": "广东肠粉·陕淳版 完整食谱",
+      "href": "/posts_from_2027/A_XCF_GDCF260712"
     },
     {
       "name": "学习心得：一键互切「仅电脑屏幕 / 仅第二屏幕」BAT脚本",
