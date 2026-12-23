@@ -1,15 +1,16 @@
 /* --------------------------------------------------------	*/
-/*	Footer */
+/*	Footer · 锦鲤主题（浅色） */
 /* --------------------------------------------------------	*/
 
 footer {
-	background:#292727;
+	background:#F4F4F3;
 	margin:40px 0 0;
 	padding:20px 0 0;
-	color:#ccc;
+	border-top:1px solid #D4D3D1;
+	color:#5C5A57;
 }
 footer h3 {
-	color:white;
+	color:#262626;
 	margin:0 0 10px 0;
 }
 footer ul {
@@ -20,10 +21,10 @@ footer ul li {
 	padding:4px 0;
 }
 footer ul li a {
-	color:#999
+	color:#5C5A57;
 }
 footer ul li a:hover {
-	color:#fff;
+	color:#93342C;
 }
 footer input[type=submit].btn {
 	margin-top:-8px!important;
@@ -45,51 +46,57 @@ footer input[type=submit].btn {
 		width:32px;
 		height:30px;
 		line-height:24px;
-		background:#222;
+		background:#E1E1E0;
 		text-decoration:none;
-		color:#fff;
-		-webkit-transition:all 0.3s;
-		-moz-transition:all 0.3s;
-		-o-transition:all 0.3s;
-		-ms-transition:all 0.3s;
-		transition:all 0.3s;
+		color:#262626;
+		-webkit-transition:all .2s cubic-bezier(.2,.8,.2,1);
+		-moz-transition:all .2s cubic-bezier(.2,.8,.2,1);
+		-o-transition:all .2s cubic-bezier(.2,.8,.2,1);
+		-ms-transition:all .2s cubic-bezier(.2,.8,.2,1);
+		transition:all .2s cubic-bezier(.2,.8,.2,1);
 	}
 	footer .social-networks .icon-facebook {
-		border:3px solid #3B5998;
+		border:3px solid #B8443A;
 	}
 	footer .social-networks .icon-facebook:hover {
-		background:#3B5998
+		background:#93342C;
+		color:#F4F4F3;
 	}
 
 	footer .social-networks .icon-github {
-		border:3px solid #A9CF54;
+		border:3px solid #8C7A5E;
 	}
 	footer .social-networks .icon-github:hover {
-		background:#A9CF54
+		background:#E1E1E0;
+		color:#262626;
 	}
 
 	footer .social-networks .icon-pinterest {
-		border:3px solid #DE2C6C;
+		border:3px solid #B8443A;
 	}
 	footer .social-networks .icon-pinterest:hover {
-		background:#DE2C6C
+		background:#93342C;
+		color:#F4F4F3;
 	}
+
 	footer .social-networks .icon-twitter {
-		border:3px solid #31CDFD;
+		border:3px solid #8C7A5E;
 	}
 	footer .social-networks .icon-twitter:hover {
-		background:#31CDFD;
+		background:#E1E1E0;
+		color:#262626;
 	}
 
 	footer .social-networks .icon-google-plus {
-		border:3px solid #C9402E;
+		border:3px solid #93342C;
 	}
 	footer .social-networks .icon-google-plus:hover {
-		background:#C9402E;
+		background:#93342C;
+		color:#F4F4F3;
 	}
 	footer .social-networks a:hover {
-		background:#000;
-		color:#fff;
+		background:#93342C;
+		color:#F4F4F3;
 	}
 
 	/* --------------------------------------------------------	*/
@@ -97,11 +104,11 @@ footer input[type=submit].btn {
 	/* --------------------------------------------------------	*/
 
 	#footer-extra {
-		background:#1c1c1c;
+		background:#EAEAEA;
 		padding:10px 0;
 		font-size:0.9em;
-		color:#999;
+		color:#5C5A57;
 	}
 	#footer-extra i {
-		color:#AFDBEA;
+		color:#5C5A57;
 	}

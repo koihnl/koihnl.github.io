@@ -1,16 +1,16 @@
 .geEditor {
-	font-family:Arial Unicode MS,Arial,Helvetica;
+	font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",Arial Unicode MS,Arial,Helvetica;
 	font-size:10pt;
 	border:none;
 	margin:0px;
 }
 .geBackgroundPage {
-  	-webkit-box-shadow:0px 0px 3px 0px #d9d9d9;
-	-moz-box-shadow:0px 0px 3px 0px #d9d9d9;
-  	box-shadow:0px 0px 3px 0px #d9d9d9;
+  	-webkit-box-shadow:0px 0px 3px 0px rgba(60,60,60,.10);
+	-moz-box-shadow:0px 0px 3px 0px rgba(60,60,60,.10);
+  	box-shadow:0px 0px 3px 0px rgba(60,60,60,.10);
 }
 .geSidebarContainer a, .geMenubar a, .geToolbar a {
-	color:black;
+	color:#262626;
 	text-decoration:none;
 }
 .geMenubarContainer, .geToolbarContainer, .geDiagramContainer, .geOutlineContainer, .geSidebarContainer, .geFooterContainer, .geHsplit, .geVsplit {
@@ -18,7 +18,7 @@
 	position:absolute;
 }
 .geDiagramContainer, .geOutlineContainer {
-	background-color:#ffffff;
+	background-color:#F4F4F3;
 }
 .geMenubar, .geToolbar {
 	white-space:nowrap;
@@ -26,21 +26,21 @@
 	width:100%;
 }
 .geMenubar .geItem, .geToolbar .geButton, .geToolbar .geLabel, .geSidebar, .geSidebarContainer .geTitle, .geSidebar .geItem, .mxPopupMenuItem {
-	-webkit-transition: all 0.1s ease-in-out;
-	-moz-transition: all 0.1s ease-in-out;
-	-o-transition: all 0.1s ease-in-out;
-	-ms-transition: all 0.1s ease-in-out;
-	transition: all 0.1s ease-in-out;
+	-webkit-transition: all .2s cubic-bezier(.2,.8,.2,1);
+	-moz-transition: all .2s cubic-bezier(.2,.8,.2,1);
+	-o-transition: all .2s cubic-bezier(.2,.8,.2,1);
+	-ms-transition: all .2s cubic-bezier(.2,.8,.2,1);
+	transition: all .2s cubic-bezier(.2,.8,.2,1);
 }
 .geMenubarContainer {
-	background-color:#ffffff;
+	background-color:#F4F4F3;
 	border-style:solid;
-	border-color:#e5e5e5;
+	border-color:#D4D3D1;
 	border-width:0px 1px 0px 1px;
 }
 .geMenubar {
 	padding:2px;
-	border-top:1px solid #e0e0e0;
+	border-top:1px solid #D4D3D1;
 }
 .geMenubar .geItem {
 	float:left;
@@ -48,30 +48,30 @@
 	cursor:default;
 }
 .geMenubar .geItem:hover {
-	background:#eeeeee;
+	background:#E1E1E0;
 }
 .geMenubar a.geStatus {
-	color:gray;
+	color:#5C5A57;
 	padding-left:30px;
 }
 .geMenubar a.geStatus:hover {
 	background:transparent;
 }
 .geMenubarMenu {
-	border:1px solid #d5d5d5 !important;
+	border:1px solid #D4D3D1 !important;
 }
 .geToolbarContainer {
-	background:whiteSmoke;
+	background:#EAEAEA;
 }
 .geToolbar {
 	padding:4px 0px 0px 10px;
-	border-top:2px solid #e0e0e0;
+	border-top:2px solid #D4D3D1;
 }
 .geToolbar .geSeparator {
 	float:left;
 	width:1px;
 	height:34px;
-	background:#e5e5e5;
+	background:#D4D3D1;
 	margin-left:6px;
 	margin-right:6px;
 }
@@ -89,14 +89,14 @@
 	filter:alpha(opacity=50);
 }
 .geToolbar .geButton:hover {
-	border:1px solid gray;
-	border-radius:2px;
+	border:1px solid #B8443A;
+	border-radius:12px;
 	opacity:1;
 	_filter:none !important;
 	filter:none;
 }
 .geToolbar .geButton:active {
-	border:1px solid black;
+	border:1px solid #B8443A;
 }
 .geToolbar .geLabel {
 	float:left;
@@ -111,14 +111,14 @@
 	filter:alpha(opacity=50);
 }
 .geToolbar .geLabel:hover {
-	border:1px solid gray;
-	border-radius:2px;
+	border:1px solid #B8443A;
+	border-radius:12px;
 	opacity:0.9;
 	_filter:alpha(opacity=90) !important;
 	filter:alpha(opacity=90);
 }
 .geToolbar .geLabel:active {
-	border:1px solid black;
+	border:1px solid #B8443A;
 	opacity:1;
 	_filter:none !important;
 	filter:none;
@@ -136,7 +136,7 @@
 	filter:alpha(opacity=20);
 }
 .geToolbarMenu {
-	border:3px solid #e0e0e0 !important;
+	border:3px solid #D4D3D1 !important;
 	-webkit-box-shadow:none !important;
 	-moz-box-shadow:none !important;
 	box-shadow:none !important;
@@ -146,13 +146,13 @@
 .geSidebarContainer {
 	overflow:hidden;
 	position:absolute;
-	border-top:1px solid #e5e5e5;
-	background:whiteSmoke;
+	border-top:1px solid #D4D3D1;
+	background:#EAEAEA;
 	overflow:auto;
 	line-height:0em;
 }
 .geSidebar {
-	border-bottom:1px solid #e5e5e5;
+	border-bottom:1px solid #D4D3D1;
 	padding-top:6px;
 	padding-bottom:6px;
 	padding-left:2px;
@@ -161,54 +161,54 @@
 .geSidebarContainer .geTitle {
 	display:block;
 	font-size:9pt;
-	border-bottom:1px solid #e5e5e5;
+	border-bottom:1px solid #D4D3D1;
 	font-weight:normal;
 	padding:6px 0px 6px 6px;
 	margin:0px;
 	cursor:pointer;
-	background:#eeeeee;
+	background:#E1E1E0;
 	white-space:nowrap;
 	overflow:hidden;
 	text-overflow:ellipsis;
 	line-height:1.4em;
 }
 .geSidebarContainer .geTitle:hover {
-	background:#e5e5e5;
+	background:#D4D3D1;
 }
 .geSidebar .geItem {
 	display:inline-block;
 	background-repeat: no-repeat;
 	background-position: 50% 50%;
 	border:1px solid transparent;
-	border-radius:2px;
+	border-radius:12px;
 	width:32px;
 	height:32px;
 	_width:34px;
 	_height:34px;
 }
 .geSidebar .geItem:hover {
-	border:1px solid gray !important;
+	border:1px solid #B8443A !important;
 }
 .geSidebarTooltip {
 	position:absolute;
-	background:white;
+	background:#F4F4F3;
 	overflow:hidden;
-	border:1px solid gray;
-	border-radius:8px;
-	-webkit-box-shadow:0px 0px 2px 2px #d5d5d5;
-	-moz-box-shadow:0px 0px 2px 2px #d5d5d5;
-	box-shadow:0px 0px 2px 2px #d5d5d5;
-	_filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color='#d5d5d5', Positive='true');
+	border:1px solid #D4D3D1;
+	border-radius:14px;
+	-webkit-box-shadow:0px 0px 2px 2px rgba(60,60,60,.10);
+	-moz-box-shadow:0px 0px 2px 2px rgba(60,60,60,.10);
+	box-shadow:0px 0px 2px 2px rgba(60,60,60,.10);
+	_filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color='#D4D3D1', Positive='true');
 }
 .geFooterContainer {
-	background:#e5e5e5;
+	background:#F4F4F3;
 }
 .geFooter {
-	border-top:1px solid #c0c0c0;
+	border-top:1px solid #D4D3D1;
 }
 .geHsplit {
 	cursor:col-resize;
-	background-color:#e5e5e5;
+	background-color:#E1E1E0;
 	background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAQAAAAHBAMAAADdS/HjAAAAGFBMVEUzMzP///9tbW1QUFCKiopBQUF8fHxfX1/IXlmXAAAAHUlEQVQImWMQEGAQFWUQFmYQF2cQEmIQE2MQEQEACy4BF67hpEwAAAAASUVORK5CYII=);
 	_background-image:url('thumb_vertical.png');
 	background-repeat:no-repeat;
@@ -217,25 +217,25 @@
 .geVsplit {
 	font-size:1pt;
 	cursor:row-resize;
-	background-color:#e5e5e5;
+	background-color:#E1E1E0;
 	background-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAEBAMAAACw6DhOAAAAGFBMVEUzMzP///9tbW1QUFCKiopBQUF8fHxfX1/IXlmXAAAAFElEQVQImWNgNVdzYBAUFBRggLMAEzYBy29kEPgAAAAASUVORK5CYII=);
 	_background-image:url('thumb_horz.png');
 	background-repeat:no-repeat;
 	background-position:center center;
 }
 .geHsplit:hover, .geVsplit:hover {
-	background-color:#d5d5d5;
+	background-color:#C5C4C2;
 }
 .geDialog {
 	position:absolute;
-	background:white;
+	background:#F4F4F3;
 	padding:20px;
-	border:10px solid whiteSmoke;
-	border-radius:8px;
-	-webkit-box-shadow: 0px 0px 2px 2px #d5d5d5;
-	-moz-box-shadow: 0px 0px 2px 2px #d5d5d5;
-	box-shadow: 0px 0px 2px 2px #d5d5d5;
-	_filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color='#d5d5d5', Positive='true');
+	border:10px solid #D4D3D1;
+	border-radius:16px;
+	-webkit-box-shadow: 0px 0px 2px 2px rgba(60,60,60,.10);
+	-moz-box-shadow: 0px 0px 2px 2px rgba(60,60,60,.10);
+	box-shadow: 0px 0px 2px 2px rgba(60,60,60,.10);
+	_filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color='#D4D3D1', Positive='true');
 }
 .geDialogClose {
 	position:absolute;
@@ -308,8 +308,8 @@
 .geSprite-startdiamondtrans { background-position: 0 -2300px; }
 .geSprite-startthindiamondtrans { background-position: 0 -2346px; }
 html div.mxRubberband {
-	border-color: #0000DD;
-	background: #99ccff;
+	border-color: #B8443A;
+	background: rgba(90, 90, 90, .12);
 }
 td.mxPopupMenuIcon div {
 	width:16px;
@@ -320,13 +320,13 @@ html td.mxPopupMenuItem {
 	padding:6px;
 }
 html div.mxPopupMenu {
-	-webkit-box-shadow: 2px 2px 3px #d5d5d5;
-	-moz-box-shadow: 2px 2px 3px #d5d5d5;
-	box-shadow: 2px 2px 3px #d5d5d5;
-	_filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color='#d0d0d0', Positive='true');
-	background: white;
+	-webkit-box-shadow: 2px 2px 3px rgba(60,60,60,.10);
+	-moz-box-shadow: 2px 2px 3px rgba(60,60,60,.10);
+	box-shadow: 2px 2px 3px rgba(60,60,60,.10);
+	_filter:progid:DXImageTransform.Microsoft.DropShadow(OffX=2, OffY=2, Color='#D4D3D1', Positive='true');
+	background: #F4F4F3;
 	position: absolute;
-	border: 3px solid #e7e7e7;
+	border: 3px solid #D4D3D1;
 	padding: 3px;
 }
 html table.mxPopupMenu {
@@ -334,16 +334,16 @@ html table.mxPopupMenu {
 	margin: 0px;
 }
 html tr.mxPopupMenuItem {
-	color: black;
+	color: #262626;
 	cursor: default;
 }
 html td.mxPopupMenuItem {
 	padding: 6px 30px 6px 30px;
-	font-family: Arial;
+	font-family: "Noto Sans SC", Arial;
 	font-size: 10pt;
 }
 html td.mxPopupMenuIcon {
-	background-color: white;
+	background-color: #F4F4F3;
 	padding: 0px;
 }
 td.mxPopupMenuIcon .geIcon {
@@ -356,17 +356,17 @@ td.mxPopupMenuIcon .geIcon {
 	_height:21px;
 }
 td.mxPopupMenuIcon .geIcon:hover {
-	border:1px solid gray;
-	border-radius:2px;
+	border:1px solid #B8443A;
+	border-radius:12px;
 	opacity:1;
 }
 html tr.mxPopupMenuItemHover {
-	background-color: #eeeeee;
-	color: black;
+	background-color: #E1E1E0;
+	color: #262626;
 }
 table.mxPopupMenu hr {
-	color:#cccccc;
-	background-color:#cccccc;
+	color:#D4D3D1;
+	background-color:#D4D3D1;
 	border:none;
 	height:1px;
 }

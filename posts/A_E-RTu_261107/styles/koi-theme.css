@@ -1,0 +1,254 @@
+/* ============================================================
+   锦鲤未离 · 主题层（Koi Theme）
+   仅承载配色变量、字体、鳞片母题、浅色覆盖与响应式规则；
+   不改变原有选择器的生效逻辑与 DOM 结构。
+   配色：冷灰底 / 浅冷灰面层 / 锦鲤朱 / 深朱红 / 鎏金 / 鳞白渐变
+   冷灰大块压阵，锦鲤朱与鎏金通过鳞片肌理、标题、页眉装饰线、
+   图标 hover 与浅朱底描边成组呈现，主题色成规模但不铺大块。
+   ============================================================ */
+
+:root {
+    --paper:        #EAEAEA;  /* 底色 · 冷灰（明度接近 #ebebeb，中性偏冷） */
+    --surface:      #F4F4F3;  /* 面层 · 浅冷灰（比 paper 亮一档，落差很小） */
+    --soft:         #E1E1E0;  /* 悬浮/分组块 · 冷灰 */
+    --gold-soft:    #E1E1E0;  /* 兼容旧引用 · 同 --soft */
+    --koi:          #B8443A;  /* 锦鲤朱 · 沉稳砖红（描边/图标/选中框/装饰线） */
+    --koi-deep:     #93342C;  /* 深朱红 · 浅底标题/链接/强调文字 */
+    --gold:         #8C7A5E;  /* 鎏金 · 暗褐金（细线/序号/悬停细描边/高光） */
+    --scale-hi:     #FFD9A0;  /* 鳞白渐变端点 */
+    --scale-white: #FFFFFF;
+    --ink:          #262626;  /* 正文/标题深灰（不用纯黑） */
+    --ink-soft:     #5C5A57;  /* 次级中性灰（5.25:1 以上） */
+    --line:         #D4D3D1;  /* 冷灰描边/分隔线 */
+    --line-deep:    #C5C4C2;  /* 分隔条/悬停描边加深一档 */
+    --koi-soft:     rgba(184, 68, 58, .09);  /* 浅朱底 · hover/选中块 */
+    --koi-softer:   rgba(184, 68, 58, .05);  /* 更浅朱底 · 分组标题 */
+    --koi-line:     rgba(184, 68, 58, .32);  /* 朱红细描边 */
+    --gold-line:    rgba(140, 122, 94, .55);  /* 鎏金细线 */
+    --shadow-warm: rgba(60, 60, 60, .10);
+    --radius:       14px;
+    --ease:         cubic-bezier(.2, .8, .2, 1);
+}
+
+/* ---------- 基础排版 ---------- */
+
+.geEditor,
+html body.geEditor {
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+    color: var(--ink);
+    line-height: 1.7;
+    background-color: var(--paper);
+}
+
+/* 标题用衬线宋体，收紧字重与字距；标题取深朱红，成规模呼应主题 */
+.geBlock h1,
+.geBlock h3,
+.geSidebarContainer .geTitle,
+.mxWindowTitle {
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", serif;
+    font-weight: 600;
+    letter-spacing: .02em;
+}
+
+/* ---------- 鳞片母题（纯 CSS，无外部图片） ---------- */
+/* 重复径向渐变构成轻量鳞片肌理；冷灰底上透出淡朱红与淡金，低透明度 */
+
+body.geEditor {
+    background-image:
+        radial-gradient(circle at 12px 12px, rgba(184, 68, 58, .08) 0, rgba(184, 68, 58, 0) 11px),
+        radial-gradient(circle at 12px 12px, rgba(140, 122, 94, .06) 0, rgba(140, 122, 94, 0) 11px);
+    background-size: 24px 24px, 24px 24px;
+    background-position: 0 0, 12px 12px;
+    background-repeat: repeat;
+}
+
+.geBlock {
+    background-image:
+        radial-gradient(circle at 8px 8px, rgba(184, 68, 58, .07) 0, rgba(184, 68, 58, 0) 9px);
+    background-size: 20px 20px;
+}
+
+/* ---------- 浅色面板覆盖（冷灰底，主题色成组点缀） ---------- */
+
+.geMenubarContainer,
+.geToolbarContainer,
+.geSidebarContainer,
+.geFooterContainer,
+.geDiagramContainer,
+.geOutlineContainer {
+    background-color: var(--surface);
+}
+
+/* 覆盖脚本内联写入的中性灰画布底与描边（仅 CSS 层面对齐主题色，不改动 JS） */
+.geDiagramContainer,
+.geOutlineContainer {
+    background-color: var(--paper) !important;
+    border-color: var(--line) !important;
+}
+
+.geMenubarContainer,
+.geToolbarContainer,
+.geSidebarContainer,
+.geFooterContainer {
+    border-color: var(--line);
+}
+
+/* 页眉顶部：锦鲤朱 → 鎏金细渐变装饰线（主题色最醒目的横向带） */
+.geMenubarContainer {
+    position: relative;
+}
+.geMenubarContainer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--koi) 0%, var(--koi-deep) 45%, var(--gold) 100%);
+    z-index: 2;
+}
+
+/* 工具栏顶部分隔线取朱红细线 */
+.geToolbar {
+    border-top: 2px solid var(--koi-line) !important;
+}
+
+/* 侧栏分组标题：深朱红文字 + 朱红竖条 + 淡朱底，重复出现形成主题节奏 */
+.geSidebarContainer .geTitle {
+    color: var(--koi-deep);
+    background: linear-gradient(90deg, var(--koi-softer) 0%, var(--soft) 45%);
+    border-left: 3px solid var(--koi);
+    border-bottom: 1px solid var(--line);
+}
+.geSidebarContainer .geTitle:hover {
+    background: var(--koi-soft);
+}
+.geSidebarContainer .geTitle input {
+    color: var(--ink-soft);
+}
+
+/* 菜单/按钮 hover：浅朱底 + 朱红描边，图标由半灰提到清晰 */
+.geMenubar .geItem:hover,
+html tr.mxPopupMenuItemHover {
+    background-color: var(--koi-soft);
+    color: var(--koi-deep);
+}
+
+.geToolbar .geButton,
+.geToolbar .geLabel {
+    opacity: .72;
+}
+.geToolbar .geButton:hover,
+.geToolbar .geLabel:hover {
+    border: 1px solid var(--koi);
+    background-color: var(--koi-soft);
+    border-radius: 12px;
+}
+.geToolbar .geButton:active,
+.geToolbar .geLabel:active {
+    border: 1px solid var(--koi-deep);
+    background-color: var(--koi-soft);
+}
+
+.geSidebar .geItem:hover {
+    border: 1px solid var(--koi) !important;
+    background-color: var(--koi-soft);
+}
+
+/* 链接与强调文字：浅底使用深朱红，保证对比度；hover 再加深 */
+.geSidebarContainer a,
+.geMenubar a,
+.geToolbar a,
+html td.mxPopupMenuItem {
+    color: var(--ink);
+}
+.geSidebarContainer a:hover,
+.geMenubar a:hover,
+.geToolbar a:hover {
+    color: var(--koi-deep);
+}
+
+/* 弹窗/窗口标题取深朱红 */
+.mxWindowTitle {
+    color: var(--koi-deep);
+}
+
+/* 面板标题：深朱红 + 鎏金细下划线 */
+.geBlock h1,
+.geBlock h3 {
+    color: var(--koi-deep);
+    border-bottom: 1px solid var(--gold-line);
+    padding-bottom: 4px;
+}
+
+/* 弹窗分隔线取淡金 */
+table.mxPopupMenu hr {
+    color: var(--gold-line);
+    background-color: var(--gold-line);
+}
+
+/* ---------- 克制的过渡：150–250ms，统一缓动 ---------- */
+
+.geMenubar .geItem,
+.geToolbar .geButton,
+.geToolbar .geLabel,
+.geSidebar,
+.geSidebarContainer .geTitle,
+.geSidebar .geItem,
+.mxPopupMenuItem,
+.geBlock,
+.geDialog,
+div.mxTooltip {
+    transition: background-color .2s var(--ease),
+                border-color .2s var(--ease),
+                opacity .2s var(--ease),
+                transform .2s var(--ease);
+}
+
+/* 选中框与选中手柄：覆盖脚本绘制层写入的蓝色描边/填充（仅 CSS 呈现层对齐主题色，不改动 JS） */
+.geDiagramContainer rect[stroke="#00a8ff"],
+.geOutlineContainer rect[stroke="#00a8ff"] {
+    stroke: #B8443A;
+}
+.geDiagramContainer rect[fill="#99ccff"],
+.geOutlineContainer rect[fill="#99ccff"] {
+    fill: #E1E1E0;
+}
+
+/* ---------- 响应式：768px 以下单列，禁止横向滚动 ---------- */
+
+@media (max-width: 768px) {
+    html, body {
+        overflow-x: hidden;
+        max-width: 100%;
+    }
+
+    .geBlock {
+        margin: 20px 12px !important;
+        padding: 24px 18px !important;
+        border-radius: var(--radius);
+    }
+
+    .geMenubar,
+    .geToolbar {
+        white-space: normal;
+        width: 100%;
+    }
+
+    .geToolbar .geButton,
+    .geToolbar .geLabel {
+        margin: 2px 1px;
+    }
+
+    /* 侧栏收窄为可折叠条，内容不删除，仅视觉收起 */
+    .geSidebarContainer {
+        width: 48px !important;
+        overflow: hidden;
+    }
+
+    .geDiagramContainer,
+    .geOutlineContainer {
+        right: 0;
+        left: 48px;
+    }
+}

@@ -1,22 +1,22 @@
 body {
-    background:#eee; /* url("../img/bg/top.png") top left repeat-x; */
+    background:#EAEAEA; /* url("../img/bg/top.png") top left repeat-x; */
     padding:40px 0 0;
-    border-top:3px solid #ddd;
+    border-top:3px solid #D4D3D1;
 }
 
 p {
-    text-shadow:#fff 0 1px 0;
+    text-shadow:none;
 }
 
 a:link, a:visited {
-    color:#338bb8;
+    color:#93342C;
     text-decoration:none;
 }
 
 a:hover {
-    color:#3799ca;
+    color:#93342C;
     text-decoration:underline;
-    
+
 }
 
 
@@ -32,13 +32,13 @@ h3 {
 .hand {
     font-family: 'Delius Swash Caps', sans-serif;
     font-weight:400;
-    color:#4fb6e9; 
+    color:#93342C;
 }
 
 .subheader {
     font-family: 'Open Sans Condensed', sans-serif;
     font-weight:600;
-    color:#aaa;
+    color:#5C5A57;
 }
 
 h2 {
@@ -59,14 +59,14 @@ h4 {
     font-family:'Open Sans', sans-serif;
     font-weight:600;
     font-size:16px;
-    
+
 }
 
 /** NAV **/
 
 .navbar {
     margin:0 0 15px;
-    
+
 }
 
 .navbar-inner {
@@ -97,13 +97,13 @@ h4 {
     font-family: 'Open Sans', sans-serif;
     font-weight:600;
     padding:6px 18px;
-    color:#888;
+    color:#5C5A57;
     text-shadow:none;
     -webkit-border-radius:16px;
     border-radius:16px;
-    background:#fff;
-    border:1px solid #ddd;
-    border-color:#ddd #d0d0d0 #bbb;
+    background:#F4F4F3;
+    border:1px solid #D4D3D1;
+    border-color:#D4D3D1 #D4D3D1 #D4D3D1;
     line-height:16px;
     text-align:center;
     min-width:60px;
@@ -112,71 +112,71 @@ h4 {
 .navbar .nav .active a {
     -webkit-border-radius:16px;
     border-radius:16px;
-    background:#4fb6e9;
-    border:1px solid #ddd;
-    border-color:#3ca3d7 #3799ca #338bb8;
-    color:#fff;
+    background:#93342C;
+    border:1px solid #D4D3D1;
+    border-color:#93342C #93342C #93342C;
+    color:#F4F4F3;
     text-shadow:none;
-    background-image: linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -o-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -moz-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -webkit-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -ms-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    
+    background-image: linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -o-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -moz-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -webkit-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -ms-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+
     background-image: -webkit-gradient(
         linear,
         left top,
         left bottom,
-        color-stop(0, rgb(146,219,255)),
-        color-stop(0.05, rgb(79,182,233)),
-        color-stop(1, rgb(57,160,211))
+        color-stop(0, #B8443A),
+        color-stop(0.05, #B8443A),
+        color-stop(1, #93342C)
     );
-    text-shadow:#3799ca 0 -1px 0;
-    box-shadow:rgba(0,0,0,0.2) 0 1px 1px;
+    text-shadow:none;
+    box-shadow:rgba(60,60,60,.12) 0 1px 1px;
 }
 
 
 .navbar .nav li a:hover {
-    color:#3799ca;
-    background-image: linear-gradient(top, rgb(255,255,255) 0%, rgb(250,250,250) 5%, rgb(244,244,244) 100%);
-    background-image: -o-linear-gradient(top, rgb(255,255,255) 0%, rgb(250,250,250) 5%, rgb(244,244,244) 100%);
-    background-image: -moz-linear-gradient(top, rgb(255,255,255) 0%, rgb(250,250,250) 5%, rgb(244,244,244) 100%);
-    background-image: -webkit-linear-gradient(top, rgb(255,255,255) 0%, rgb(250,250,250) 5%, rgb(244,244,244) 100%);
-    background-image: -ms-linear-gradient(top, rgb(255,255,255) 0%, rgb(250,250,250) 5%, rgb(244,244,244) 100%);
-    
+    color:#93342C;
+    background-image: linear-gradient(top, #F4F4F3 0%, #F4F4F3 5%, #E1E1E0 100%);
+    background-image: -o-linear-gradient(top, #F4F4F3 0%, #F4F4F3 5%, #E1E1E0 100%);
+    background-image: -moz-linear-gradient(top, #F4F4F3 0%, #F4F4F3 5%, #E1E1E0 100%);
+    background-image: -webkit-linear-gradient(top, #F4F4F3 0%, #F4F4F3 5%, #E1E1E0 100%);
+    background-image: -ms-linear-gradient(top, #F4F4F3 0%, #F4F4F3 5%, #E1E1E0 100%);
+
     background-image: -webkit-gradient(
         linear,
         left top,
         left bottom,
-        color-stop(0, rgb(255,255,255)),
-        color-stop(0.05, rgb(250,250,250)),
-        color-stop(1, rgb(244,244,244))
+        color-stop(0, #F4F4F3),
+        color-stop(0.05, #F4F4F3),
+        color-stop(1, #E1E1E0)
     );
-    box-shadow:rgba(0,0,0,0.1) 0 1px 3px;
-    text-shadow:#fff 0 0 2px;
+    box-shadow:rgba(60,60,60,.12) 0 1px 3px;
+    text-shadow:none;
 }
 
 
 .navbar .nav .active a:hover {
-    background:#3ca3d7;
-    color:#fff;
+    background:#93342C;
+    color:#F4F4F3;
     text-shadow:none;
-    background-image: linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -o-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -moz-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -webkit-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -ms-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    
+    background-image: linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -o-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -moz-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -webkit-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -ms-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+
     background-image: -webkit-gradient(
         linear,
         left top,
         left bottom,
-        color-stop(0, rgb(146,219,255)),
-        color-stop(0.05, rgb(79,182,233)),
-        color-stop(1, rgb(57,160,211))
+        color-stop(0, #B8443A),
+        color-stop(0.05, #B8443A),
+        color-stop(1, #93342C)
     );
-    text-shadow:#3799ca 0 -1px 0;
-    box-shadow:rgba(0,0,0,0.1) 0 1px 3px;
+    text-shadow:none;
+    box-shadow:rgba(60,60,60,.12) 0 1px 3px;
 }
 
 
@@ -204,11 +204,11 @@ h4 {
 
 
 .box {
-    background:#fff;
+    background:#F4F4F3;
     box-shadow:none;
-    border:1px solid #ddd;
-    -webkit-border-radius:3px;
-    border-radius:3px;
+    border:1px solid #D4D3D1;
+    -webkit-border-radius:12px;
+    border-radius:12px;
     padding:60px 0;
     margin-top:15px;
     margin-bottom:60px;
@@ -232,7 +232,7 @@ h4 {
 }
 
 .thumbnail {
-    background:#fff;
+    background:#F4F4F3;
 }
 
 .thumbnail span {
@@ -244,8 +244,8 @@ h4 {
     font-family:'Open Sans', sans-serif;
     font-weight:600;
     font-size:14px;
-    color:#000;
-    text-shadow:rgba(0,0,0,0.4) 0 1px 2px;
+    color:#262626;
+    text-shadow:rgba(60,60,60,.12) 0 1px 2px;
 }
 
 /*** PRICING ****/
@@ -256,13 +256,13 @@ h4 {
 }
 
 .pricing .well {
-    background:#fff;
+    background:#F4F4F3;
     box-shadow:none;
-    border:1px solid #ddd;
+    border:1px solid #D4D3D1;
 }
 
 .pricing .well.highlighted {
-    box-shadow:rgba(0,0,0,0.2) 0 0 10px;
+    box-shadow:rgba(60,60,60,.12) 0 0 10px;
     margin-top:-19px;
     padding-top:38px;
     padding-bottom:38px;
@@ -276,8 +276,8 @@ h4 {
     list-style:none;
     text-align:center;
     padding:8px 0;
-    border-bottom:1px solid #eee;
-    
+    border-bottom:1px solid #D4D3D1;
+
 }
 
 .pricing .well h4 {
@@ -290,27 +290,27 @@ h4 {
     font-size:14px;
     -webkit-border-radius:64px;
     border-radius:64px;
-    background:#71be42;
-    border:1px solid #ddd;
-    border-color:#7dca4f #71be42 #63a73a;
-    color:#fff;
+    background:#F4F4F3;
+    border:1px solid #D4D3D1;
+    border-color:#E1E1E0 #D4D3D1 #D4D3D1;
+    color:#262626;
     text-shadow:none;
-    
-    background-image: -o-linear-gradient(top, rgb(188,255,146) 0%, rgb(144,231,91) 5%, rgb(124,202,79) 100%);
-    background-image: -moz-linear-gradient(top, rgb(188,255,146) 0%, rgb(144,231,91) 5%, rgb(124,202,79) 100%);
-    background-image: -webkit-linear-gradient(top, rgb(188,255,146) 0%, rgb(144,231,91) 5%, rgb(124,202,79) 100%);
-    background-image: -ms-linear-gradient(top, rgb(188,255,146) 0%, rgb(144,231,91) 5%, rgb(124,202,79) 100%);
+
+    background-image: -o-linear-gradient(top, #FFFFFF 0%, #F4F4F3 5%, #E1E1E0 100%);
+    background-image: -moz-linear-gradient(top, #FFFFFF 0%, #F4F4F3 5%, #E1E1E0 100%);
+    background-image: -webkit-linear-gradient(top, #FFFFFF 0%, #F4F4F3 5%, #E1E1E0 100%);
+    background-image: -ms-linear-gradient(top, #FFFFFF 0%, #F4F4F3 5%, #E1E1E0 100%);
     background-image: -webkit-gradient(
         linear,
         left top,
         left bottom,
-        color-stop(0, rgb(188,255,146)),
-        color-stop(0.05, rgb(144,231,91)),
-        color-stop(1, rgb(124,202,79))
+        color-stop(0, #FFFFFF),
+        color-stop(0.05, #F4F4F3),
+        color-stop(1, #E1E1E0)
     );
-    background-image: linear-gradient(top, rgb(188,255,146) 0%, rgb(144,231,91) 5%, rgb(124,202,79) 100%);
-    text-shadow:#63a73a 0 -1px 0;
-    box-shadow:rgba(0,0,0,0.3) 0 1px 3px;
+    background-image: linear-gradient(top, #FFFFFF 0%, #F4F4F3 5%, #E1E1E0 100%);
+    text-shadow:none;
+    box-shadow:rgba(60,60,60,.12) 0 1px 3px;
     position:absolute;
     height:32px;
     padding:16px 0;
@@ -331,44 +331,44 @@ h4 {
     padding:15px 30px;
     -webkit-border-radius:32px;
     border-radius:32px;
-    background:#4fb6e9;
-    border:1px solid #ddd;
-    border-color:#3ca3d7 #3799ca #338bb8;
-    color:#fff;
+    background:#93342C;
+    border:1px solid #D4D3D1;
+    border-color:#93342C #93342C #93342C;
+    color:#F4F4F3;
     text-shadow:none;
-    background-image: linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -o-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -moz-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -webkit-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    background-image: -ms-linear-gradient(top, rgb(146,219,255) 0%, rgb(79,182,233) 5%, rgb(57,160,211) 100%);
-    
+    background-image: linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -o-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -moz-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -webkit-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+    background-image: -ms-linear-gradient(top, #B8443A 0%, #B8443A 5%, #93342C 100%);
+
     background-image: -webkit-gradient(
         linear,
         left top,
         left bottom,
-        color-stop(0, rgb(146,219,255)),
-        color-stop(0.05, rgb(79,182,233)),
-        color-stop(1, rgb(57,160,211))
+        color-stop(0, #B8443A),
+        color-stop(0.05, #B8443A),
+        color-stop(1, #93342C)
     );
-    text-shadow:#3799ca 0 -1px 0;
-    box-shadow:rgba(0,0,0,0.2) 0 1px 1px;
+    text-shadow:none;
+    box-shadow:rgba(60,60,60,.12) 0 1px 1px;
 
 }
 
 .signup:link, .signup:visited {
-    color:#fff;
+    color:#F4F4F3;
 }
 
 .signup:hover {
-    background:#3ca3d7;
+    background:#93342C;
     box-shadow:none;
-    color:#fff;
+    color:#F4F4F3;
     text-decoration:none;
 }
 
 .table {
-    background:#fff;
-    
+    background:#F4F4F3;
+
 }
 
 
@@ -377,7 +377,7 @@ h4 {
 }
 
 .table tbody tr:hover td {
-    background:#fff;
+    background:#F4F4F3;
 }
 
 form h4 {
@@ -411,9 +411,9 @@ form h4 {
    left:10px;
    width:50%;
    height:20%;
-   -webkit-box-shadow:0 15px 10px rgba(0, 0, 0, 0.7);
-   -moz-box-shadow:0 15px 10px rgba(0, 0, 0, 0.7);
-   box-shadow:0 15px 15px rgba(0, 0, 0, 0.7);
+   -webkit-box-shadow:0 15px 10px rgba(60,60,60,.12);
+   -moz-box-shadow:0 15px 10px rgba(60,60,60,.12);
+   box-shadow:0 15px 15px rgba(60,60,60,.12);
    -webkit-transform:rotate(-2deg);
    -moz-transform:rotate(-2deg);
    -o-transform:rotate(-2deg);
@@ -449,44 +449,44 @@ form h4 {
 /*** MEDIA QUERIES ****/
 
 @media (max-width: 767px) {
-    
+
     .navbar .brand {
         float:none;
         margin-bottom:15px;
     }
-    
+
     .navbar .nav {
         clear:both;
         margin-top:15px;
         float:none;
     }
-    
+
     .navbar .nav li {
         float:none;
         margin:0 0 15px 0;
     }
-    
+
     .navbar .nav li a {
         padding-left:0;
         padding-right:0;
     }
-    
+
     .container {
         padding-left:10px;
         padding-right:10px;
     }
-    
+
     .pricing .well.highlighted {
         margin-top:0;
-        
+
     }
-    
+
     .pricing .spot {
         margin-left:15px;
         margin-top:-15px;
     }
-    
-    
+
+
     .box {
         padding:15px;
     }
@@ -497,12 +497,12 @@ form h4 {
         font-size:32px;
         line-height:36px;
     }
-    
+
     h3 {
         font-size:26px;
         line-height:30px;
     }
-    
+
     .pricing {
         padding-top:0;
         margin-top:30px;
